@@ -37,4 +37,4 @@ Para clonar e executar este aplicativo, você precisará do [Git](https://git-sc
 do [Android Studio](https://developer.android.com/studio) instalados.
 1. Clone o repositório:
 ```bash
-git clone https://github.com/WesleyMzzz/PowerCalc.git
+git clone  https://github.com/MestreFroust/Calculadora-de-Energia-Consciente
